@@ -162,9 +162,6 @@
         }
     </style>
 
-    <!-- Progressive .HEIC Browser Decoder (Non-intrusive fallback for Chrome/Edge/Firefox) -->
-    <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js"></script>
-
     <!-- Scoped Editorial Magazine Styles for #gallery (.mag-*) -->
     <style id="mag-editorial-styles">
         .mag-rule {
@@ -2005,7 +2002,7 @@
            Includes:
            - Part I: 7 Chronological Travel Spreads (Split Video, 16:9 Feature, 4:5 Carousels)
            - Part II: 5 Curated Photography & Lifestyle Collections + Food/Coffee Sub-Filter
-           - Progressive .HEIC Browser Decoder (heic2any) + Editorial Fallback Cards
+           - Standard .JPG Gallery Images + Editorial Fallback Cards
            - Full-View Uncropped Lightbox Modal with Keyboard & Touch Swipe Support
            -------------------------------------------------------------------------- */
         const MAG_TRAVEL_ENTRIES = [
@@ -2051,19 +2048,19 @@
                     },
                     {
                         type: 'image',
-                        src: 'higatangan2.heic',
+                        src: 'higatangan2.jgp',
                         title: 'Higatangan Coastline',
                         caption: 'Standing by the water’s edge with Higatangan’s sunlit shoreline and turquoise shallows stretching behind.'
                     },
                     {
                         type: 'image',
-                        src: 'higatangan3.HEIC',
+                        src: 'higatangan3.jpg',
                         title: 'Salt-Air Solo Frame',
                         caption: 'A quick sunlit solo selfie under clear Biliran skies.'
                     },
                     {
                         type: 'image',
-                        src: 'higatangan4.HEIC',
+                        src: 'higatangan4.jpg',
                         title: 'Shoreline Memories with Friends',
                         caption: 'Gathered along Higatangan Beach with friends, soaking in warm sun and island breeze.'
                     }
@@ -2105,13 +2102,13 @@
                 slides: [
                     {
                         type: 'image',
-                        src: 'daraitan1.HEIC',
+                        src: 'daraitan1.jpg',
                         title: 'Mt. Daraitan Trailhead & Ascent',
                         caption: 'Setting out on the steep Tanay trail—opening frame of the Mt. Daraitan climb.'
                     },
                     {
                         type: 'image',
-                        src: 'daraitan2.heic',
+                        src: 'daraitan2.jpg',
                         title: 'Beneath the Rainforest Canopy',
                         caption: 'Climbing root-laced forest slopes deep inside Tanay’s lush mountain corridor.'
                     },
@@ -2124,13 +2121,13 @@
                     },
                     {
                         type: 'image',
-                        src: 'daraitan3.heic',
+                        src: 'daraitan3.jpg',
                         title: 'Limestone Footholds',
                         caption: 'Pausing mid-scramble where weathered karst boulders rise out of the greenery.'
                     },
                     {
                         type: 'image',
-                        src: 'daraitan4.heic',
+                        src: 'daraitan4.jpg',
                         title: 'Sierra Madre Horizon',
                         caption: 'Looking out across rolling emerald ridges and misty valleys from upper Daraitan.'
                     },
@@ -2143,13 +2140,13 @@
                     },
                     {
                         type: 'image',
-                        src: 'daraitan5.heic',
+                        src: 'daraitan5.jpg',
                         title: 'Perched Above Tanay',
                         caption: 'Standing atop pale limestone formations with the winding river valley far below.'
                     },
                     {
                         type: 'image',
-                        src: 'daraitan6.HEIC',
+                        src: 'daraitan6.jpg',
                         title: 'Earned Summit Grit',
                         caption: 'Mud-streaked trail gear and unmistakable summit satisfaction on Mt. Daraitan.'
                     },
@@ -2176,7 +2173,7 @@
                 slides: [
                     {
                         type: 'image',
-                        src: 'tinipak1.heic',
+                        src: 'tinipak1.jpg',
                         title: 'Riverside Breather After the Hike',
                         caption: 'Unwinding along the banks of Tinipak River immediately after descending Mt. Daraitan.'
                     },
@@ -2189,7 +2186,7 @@
                     },
                     {
                         type: 'image',
-                        src: 'tinipak3.heic',
+                        src: 'tinipak3.jpg',
                         title: 'Sculpted Riverbed Stone',
                         caption: 'Natural white marble and carved rock formations lining the Tinipak gorge.'
                     }
@@ -2209,13 +2206,13 @@
                 slides: [
                     {
                         type: 'image',
-                        src: 'elyu1.heic',
+                        src: 'elyu1.jpg',
                         title: 'La Union Surfboard Emblem',
                         caption: 'The iconic La Union surfboard standing tall against coastal light in San Juan.'
                     },
                     {
                         type: 'image',
-                        src: 'elyu2.heic',
+                        src: 'elyu2.jpg',
                         title: 'San Juan Shoreline Portrait',
                         caption: 'Afternoon portrait catching the warm sea breeze in Elyu.'
                     },
@@ -2228,13 +2225,13 @@
                     },
                     {
                         type: 'image',
-                        src: 'elyu4.HEIC',
+                        src: 'elyu4.jpg',
                         title: 'Tide Line with Friends',
                         caption: 'Unfiltered smiles with friends along La Union’s surf-washed shore.'
                     },
                     {
                         type: 'image',
-                        src: 'elyu5.HEIC',
+                        src: 'elyu5.jpg',
                         title: 'West Coast Horizon Glow',
                         caption: 'Deep amber and tangerine twilight settling peacefully over the ocean.'
                     }
@@ -2301,52 +2298,52 @@
             // 1. In Loving Memory — Miko & Nero (4)
             { collection: 'memory', badge: 'In Loving Memory', src: 'mikonero.JPG', title: 'Miko & Nero Together', caption: 'Side by side—Miko, my gentle male Siamese, and Nero, my pure white companion, forever cherished in memory.' },
             { collection: 'memory', badge: 'In Loving Memory', src: 'nero1.JPG', title: 'Nero in Quiet Light', caption: 'Pure white coat and calm, watchful eyes that brought warmth to every ordinary day at home.' },
-            { collection: 'memory', badge: 'In Loving Memory', src: 'nero2.HEIC', title: 'My Pure White Shadow', caption: 'Unhurried afternoon stillness with sweet Nero—gentle, loyal, and deeply missed.' },
+            { collection: 'memory', badge: 'In Loving Memory', src: 'nero2.jpg', title: 'My Pure White Shadow', caption: 'Unhurried afternoon stillness with sweet Nero—gentle, loyal, and deeply missed.' },
             { collection: 'memory', badge: 'In Loving Memory', src: 'miko1.JPG', title: 'Beloved Miko', caption: 'Classic Siamese charm and affectionate company that lives on permanently in heart and memory.' },
 
             // 2. Skies & Golden Hours (3)
-            { collection: 'skies', badge: 'Skies & Golden Hours', src: 'fullmoon.heic', title: 'Midnight Full Moon', caption: 'Crisp midnight frame of a luminous full white moon suspended in clear night air.' },
-            { collection: 'skies', badge: 'Skies & Golden Hours', src: 'sunriseroad.HEIC', title: 'Post-Shift Sunrise Walk', caption: 'Quiet morning glow spilling across the road on the walk home after work.' },
-            { collection: 'skies', badge: 'Skies & Golden Hours', src: 'nightsky.HEIC', title: 'Tagaytay Starlight', caption: 'Star-dusted night sky captured from the cool highland terrace at Starbucks Hiraya in Tagaytay.' },
+            { collection: 'skies', badge: 'Skies & Golden Hours', src: 'fullmoon.jpg', title: 'Midnight Full Moon', caption: 'Crisp midnight frame of a luminous full white moon suspended in clear night air.' },
+            { collection: 'skies', badge: 'Skies & Golden Hours', src: 'sunriseroad.jpg', title: 'Post-Shift Sunrise Walk', caption: 'Quiet morning glow spilling across the road on the walk home after work.' },
+            { collection: 'skies', badge: 'Skies & Golden Hours', src: 'nightsky.jpg', title: 'Tagaytay Starlight', caption: 'Star-dusted night sky captured from the cool highland terrace at Starbucks Hiraya in Tagaytay.' },
 
             // 3. Aesthetics & Everyday Places (5)
-            { collection: 'aesthetics', badge: 'Biliran Interior', src: 'bamboohouse.HEIC', title: 'Seashells & Woven Bamboo', caption: 'Seashells arranged neatly above a bookshelf inside a warm woven bamboo home in Biliran.' },
-            { collection: 'aesthetics', badge: 'Cubao Expo', src: 'ceilinglight.heic', title: 'Warm Café Fixtures', caption: 'Warm ambient ceiling fixtures casting golden light inside a tucked-away café at Cubao Expo.' },
-            { collection: 'aesthetics', badge: 'Cubao Expo', src: 'flowershop.HEIC', title: 'Sidewalk Flower Stand', caption: 'Freshly bundled blooms spilling color outside a Cubao Expo flower shop.' },
-            { collection: 'aesthetics', badge: 'Tarlac', src: 'sunflower.heic', title: 'Small Tarlac Sunflower', caption: 'A lone small sunflower catching bright provincial daylight in Tarlac.' },
-            { collection: 'aesthetics', badge: 'Tarlac', src: 'swing.heic', title: 'Three Quiet Swings', caption: 'Three still swings resting in afternoon calm at a quiet neighborhood playground in Tarlac.' },
+            { collection: 'aesthetics', badge: 'Biliran Interior', src: 'bamboohouse.jpg', title: 'Seashells & Woven Bamboo', caption: 'Seashells arranged neatly above a bookshelf inside a warm woven bamboo home in Biliran.' },
+            { collection: 'aesthetics', badge: 'Cubao Expo', src: 'ceilinglight.jpg', title: 'Warm Café Fixtures', caption: 'Warm ambient ceiling fixtures casting golden light inside a tucked-away café at Cubao Expo.' },
+            { collection: 'aesthetics', badge: 'Cubao Expo', src: 'flowershop.jpg', title: 'Sidewalk Flower Stand', caption: 'Freshly bundled blooms spilling color outside a Cubao Expo flower shop.' },
+            { collection: 'aesthetics', badge: 'Tarlac', src: 'sunflower.jpg', title: 'Small Tarlac Sunflower', caption: 'A lone small sunflower catching bright provincial daylight in Tarlac.' },
+            { collection: 'aesthetics', badge: 'Tarlac', src: 'swing.jpg', title: 'Three Quiet Swings', caption: 'Three still swings resting in afternoon calm at a quiet neighborhood playground in Tarlac.' },
 
             // 4A. Food — Table & Plates (11 exact case-sensitive files)
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food1.HEIC', title: 'Table Note No. 01', caption: 'Savory comfort plate shared over unhurried conversation.' },
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food2.HEIC', title: 'Table Note No. 02', caption: 'Hearty flavors after a full week of focused work.' },
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food3.HEIC', title: 'Table Note No. 03', caption: 'Weekend dining discovery plated fresh from the kitchen.' },
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food4.HEIC', title: 'Table Note No. 04', caption: 'Warm, familiar favorites worth coming back for.' },
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food5.HEIC', title: 'Table Note No. 05', caption: 'Crisp textures and rich seasoning from a favorite local spot.' },
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food6.HEIC', title: 'Table Note No. 06', caption: 'Good company and generous portions around the table.' },
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food7.heic', title: 'Table Note No. 07', caption: 'Midweek treat turning an ordinary evening into an occasion.' },
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food8.HEIC', title: 'Table Note No. 08', caption: 'Road-trip dining stop packed with bold local character.' },
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food9.HEIC', title: 'Table Note No. 09', caption: 'Slow dinner unwind after chasing deadlines and trails.' },
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food10.HEIC', title: 'Table Note No. 10', caption: 'Crafted comfort dish captured right before the first bite.' },
-            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food11.HEIC', title: 'Table Note No. 11', caption: 'Closing course from a memorable neighborhood food crawl.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food1.jpg', title: 'Table Note No. 01', caption: 'Savory comfort plate shared over unhurried conversation.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food2.jpg', title: 'Table Note No. 02', caption: 'Hearty flavors after a full week of focused work.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food3.jpg', title: 'Table Note No. 03', caption: 'Weekend dining discovery plated fresh from the kitchen.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food4.jpg', title: 'Table Note No. 04', caption: 'Warm, familiar favorites worth coming back for.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food5.jpg', title: 'Table Note No. 05', caption: 'Crisp textures and rich seasoning from a favorite local spot.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food6.jpg', title: 'Table Note No. 06', caption: 'Good company and generous portions around the table.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food7.jpg', title: 'Table Note No. 07', caption: 'Midweek treat turning an ordinary evening into an occasion.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food8.jpg', title: 'Table Note No. 08', caption: 'Road-trip dining stop packed with bold local character.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food9.jpg', title: 'Table Note No. 09', caption: 'Slow dinner unwind after chasing deadlines and trails.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food10.jpg', title: 'Table Note No. 10', caption: 'Crafted comfort dish captured right before the first bite.' },
+            { collection: 'food-coffee', sub: 'food', badge: 'Table & Plates', src: 'food11.jpg', title: 'Table Note No. 11', caption: 'Closing course from a memorable neighborhood food crawl.' },
 
             // 4B. Coffee — Daily Rituals (9 exact case-sensitive files)
-            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee1.HEIC', title: 'Pour No. 01 — First Cup', caption: 'Chilled espresso craft setting the tone for a focused day.' },
-            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee2.heic', title: 'Pour No. 02 — Café Corner', caption: 'Quiet table, balanced roast, and a moment to reset.' },
-            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee3.HEIC', title: 'Pour No. 03 — Iced Latte Hour', caption: 'Creamy layered iced pour from a neighborhood coffee run.' },
-            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee4.HEIC', title: 'Pour No. 04 — Slow Afternoon', caption: 'Mid-afternoon caffeine ritual paired with warm café light.' },
-            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee5.heic', title: 'Pour No. 05 — Barista Craft', caption: 'Dialed-in espresso notes discovered while café-hopping.' },
-            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee6.HEIC', title: 'Pour No. 06 — Weekend Brew', caption: 'Easy Saturday morning pace with a cold glass in hand.' },
-            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee7.heic', title: 'Pour No. 07 — Quiet Pause', caption: 'Ten calm minutes between errands with a fresh specialty pour.' },
-            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee8.heic', title: 'Pour No. 08 — Roast & Texture', caption: 'Smooth milk-and-espresso balance at a tucked-away espresso bar.' },
-            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee9.HEIC', title: 'Pour No. 09 — Golden Cup', caption: 'Late-day coffee stop before evening playlists kick in.' },
+            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee1.jpg', title: 'Pour No. 01 — First Cup', caption: 'Chilled espresso craft setting the tone for a focused day.' },
+            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee2.jpg', title: 'Pour No. 02 — Café Corner', caption: 'Quiet table, balanced roast, and a moment to reset.' },
+            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee3.jpg', title: 'Pour No. 03 — Iced Latte Hour', caption: 'Creamy layered iced pour from a neighborhood coffee run.' },
+            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee4.jpg', title: 'Pour No. 04 — Slow Afternoon', caption: 'Mid-afternoon caffeine ritual paired with warm café light.' },
+            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee5.jpg', title: 'Pour No. 05 — Barista Craft', caption: 'Dialed-in espresso notes discovered while café-hopping.' },
+            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee6.jpg', title: 'Pour No. 06 — Weekend Brew', caption: 'Easy Saturday morning pace with a cold glass in hand.' },
+            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee7.jpg', title: 'Pour No. 07 — Quiet Pause', caption: 'Ten calm minutes between errands with a fresh specialty pour.' },
+            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee8.jpg', title: 'Pour No. 08 — Roast & Texture', caption: 'Smooth milk-and-espresso balance at a tucked-away espresso bar.' },
+            { collection: 'food-coffee', sub: 'coffee', badge: 'Coffee Rituals', src: 'coffee9.jpg', title: 'Pour No. 09 — Golden Cup', caption: 'Late-day coffee stop before evening playlists kick in.' },
 
             // 5. Street Cats (3 exact case-sensitive files)
-            { collection: 'cats', badge: 'Street Cats · Tarlac', src: 'cat1.heic', title: 'Tarlac Sidewalk Greeting', caption: 'A friendly stray cat pausing along a quiet Tarlac lane to say hello.' },
-            { collection: 'cats', badge: 'Street Cats · BGC', src: 'cat2.heic', title: 'BGC Jogging Companion', caption: 'Calm neighborhood local spotted lounging mid-jog along BGC.' },
-            { collection: 'cats', badge: 'Street Cats · BGC', src: 'cat3.HEIC', title: 'Curious BGC Runner’s Friend', caption: 'Another curious BGC regular met along the morning running route.' }
+            { collection: 'cats', badge: 'Street Cats · Tarlac', src: 'cat1.jpg', title: 'Tarlac Sidewalk Greeting', caption: 'A friendly stray cat pausing along a quiet Tarlac lane to say hello.' },
+            { collection: 'cats', badge: 'Street Cats · BGC', src: 'cat2.jpg', title: 'BGC Jogging Companion', caption: 'Calm neighborhood local spotted lounging mid-jog along BGC.' },
+            { collection: 'cats', badge: 'Street Cats · BGC', src: 'cat3.jpg', title: 'Curious BGC Runner’s Friend', caption: 'Another curious BGC regular met along the morning running route.' }
         ];
 
-        // State trackers for carousels, lifestyle filters, HEIC decoding & full-view lightbox
+        // State trackers for carousels, lifestyle filters & full-view lightbox
         const magCarouselIndices = {};
         let magActiveCollection = 'all';
         let magFoodCoffeeSub = 'all'; // 'all' | 'food' | 'coffee'
@@ -2354,10 +2351,6 @@
         let magLbItems = [];
         let magLbIndex = 0;
         let magLbAlbumLabel = '';
-
-        // Progressive .HEIC conversion cache (avoids re-decoding already converted local photos)
-        const magHeicBlobCache = new Map();
-        const magHeicInFlight = new Map();
 
         function escapeMagHtml(str) {
             return String(str || '')
@@ -2368,55 +2361,13 @@
                 .replace(/'/g, '&#39;');
         }
 
-        // Non-intrusive progressive .HEIC -> JPEG resolver + tasteful editorial placeholder fallback
+        // Editorial image error fallback + placeholder card
         async function handleMagImageError(imgEl) {
             if (!imgEl || imgEl.dataset.magDone === '1') return;
             const exactSrc = imgEl.dataset.exactSrc || imgEl.getAttribute('src') || '';
             const stage = imgEl.dataset.magStage || 'init';
 
             if (stage === 'init') {
-                imgEl.dataset.magStage = 'heic-check';
-
-                // 1. Instant reuse if already converted in this session
-                if (magHeicBlobCache.has(exactSrc)) {
-                    imgEl.dataset.magDone = '1';
-                    imgEl.src = magHeicBlobCache.get(exactSrc);
-                    return;
-                }
-
-                // 2. Progressive client-side .HEIC / .heic decode via heic2any when file exists locally
-                if (/\.heic$/i.test(exactSrc) && typeof window.heic2any === 'function') {
-                    try {
-                        let decodePromise = magHeicInFlight.get(exactSrc);
-                        if (!decodePromise) {
-                            decodePromise = (async () => {
-                                const response = await fetch(exactSrc);
-                                if (!response.ok) throw new Error('File unavailable');
-                                const cType = response.headers.get('content-type') || '';
-                                if (cType.includes('text/html')) throw new Error('HTML fallback');
-                                const rawBlob = await response.blob();
-                                if (!rawBlob || rawBlob.size < 128) throw new Error('Invalid blob');
-                                const converted = await window.heic2any({
-                                    blob: rawBlob,
-                                    toType: 'image/jpeg',
-                                    quality: 0.86
-                                });
-                                const jpegBlob = Array.isArray(converted) ? converted[0] : converted;
-                                const blobUrl = URL.createObjectURL(jpegBlob);
-                                magHeicBlobCache.set(exactSrc, blobUrl);
-                                return blobUrl;
-                            })();
-                            magHeicInFlight.set(exactSrc, decodePromise);
-                        }
-                        const resolvedUrl = await decodePromise;
-                        imgEl.dataset.magDone = '1';
-                        imgEl.src = resolvedUrl;
-                        return;
-                    } catch (err) {
-                        magHeicInFlight.delete(exactSrc);
-                    }
-                }
-
                 // 3. Try .jpg / .JPG sibling in case files were converted in repo
                 const stem = exactSrc.replace(/\.[^/.]+$/, '');
                 if (stem && !/\.jpg$/i.test(exactSrc)) {
@@ -3007,7 +2958,7 @@
                     ></video>
                 `;
             } else {
-                const cachedSrc = magHeicBlobCache.get(item.src) || item.src;
+                const cachedSrc = item.src;
                 stage.innerHTML = `
                     <div class="relative flex items-center justify-center">
                         <img 
